@@ -1,0 +1,17 @@
+[package]
+name = "dlv-sidecar"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+base64.workspace = true
+dlv-contracts = { path = "../dlv-contracts" }
+dlv-core = { path = "../dlv-core", features = ["bittorrent"] }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true

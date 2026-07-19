@@ -1,0 +1,30 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Node
+node_modules/
+dist/
+dist-electron/
+release/
+.pnpm-store/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
+*.part
+*.log
+
+# Environment and signing
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12

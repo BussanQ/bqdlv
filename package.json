@@ -1,0 +1,15 @@
+{
+  "name": "dlv-workspace",
+  "version": "0.1.0-preview",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "pnpm --filter @dlv/desktop dev",
+    "build": "pnpm --filter @dlv/desktop build",
+    "package:win": "pnpm --filter @dlv/desktop package:win",
+    "typecheck": "pnpm --filter @dlv/desktop typecheck"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["electron", "esbuild"]
+  }
+}
