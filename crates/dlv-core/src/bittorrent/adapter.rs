@@ -52,7 +52,7 @@ mod enabled {
                         folder: Some(state_directory.as_ref().to_owned()),
                     }),
                     fastresume: true,
-                    listen_port_range: Some(6881..6891),
+                    listen_port_range: Some(49152..65535),
                     enable_upnp_port_forwarding: false,
                     concurrent_init_limit: Some(3),
                     defer_writes_up_to: Some(32),

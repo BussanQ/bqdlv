@@ -16,6 +16,7 @@
   --blue: #3987e5;
   --green: #0ca30c;
   --red: #d03b3b;
+  --font-song: "SimSun", "宋体", serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -193,6 +194,12 @@ h1 { margin: 0; font-size: 27px; letter-spacing: -.03em; }
 .drawer-section { margin-top: 14px; padding: 15px; border: 1px solid var(--line); border-radius: 9px; }
 .drawer-section span { color: var(--muted); font-size: 9px; }
 .drawer-section p { margin: 8px 0 0; overflow-wrap: anywhere; color: #b7bab7; font: 10px/1.6 "Cascadia Mono", "Consolas", monospace; }
+.nav-caption,
+.drawer-head > div > span,
+.detail-grid,
+.detail-grid dd,
+.drawer-section,
+.drawer-section p { font-family: var(--font-song); }
 .error-panel { display: flex; gap: 10px; margin-top: 14px; padding: 14px; color: #e66767; border: 1px solid rgba(208,59,59,.22); border-radius: 9px; background: rgba(208,59,59,.07); }
 .error-panel strong { font-size: 10px; }.error-panel p { margin: 5px 0 0; color: #c58d8d; font-size: 9px; line-height: 1.5; }
 
